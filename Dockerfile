@@ -17,7 +17,7 @@ ENV TZ="Etc/UTC"
 RUN \
   echo "**** install packages ****" && \
   apk add --no-cache \
-    ffmpeg=8.1.4-r0 \
+    ffmpeg=9.1-r0 \
     libxml2=2.13.9-r5 \
     libxslt=1.1.43-r4 \
     mediainfo=26.01-r0 \
