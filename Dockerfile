@@ -21,7 +21,7 @@ RUN \
     libxml2=2.13.9-r5 \
     libxslt=1.1.43-r4 \
     mediainfo=26.10-r0 \
-    python3=3.14.10-r2 && \
+    python3=3.14.10-r1 && \
   echo "**** install bazarr ****" && \
   mkdir -p \
     /app/bazarr/bin && \
